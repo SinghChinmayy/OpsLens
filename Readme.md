@@ -38,6 +38,7 @@ OpsLens will include its own evaluation module, fixtures, scenario catalogue, an
 ## Documentation
 
 - [Product direction, architecture, and milestones](Docs/product-direction.md)
+- [Initial investigation architecture research](Docs/research-foundations.md)
 - [Project instructions](AGENTS.md)
 - [Historical API study guide](Docs/learnings/api-guide.md)
 - [Historical week-one exercise](Docs/logs/week1.md)
